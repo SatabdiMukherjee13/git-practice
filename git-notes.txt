@@ -52,3 +52,9 @@ Q17: Difference Between Three Diff Commands after adding one line
 -git diff HEAD - Displayed both the previously staged changes and the newly added unstaged line.
 
 reason- I added one more line to git-notes.txt after staging the previous changes. Since I did not run git add again, the new line remained unstaged. Therefore, git diff showed the new line, while git diff --staged showed only the previously staged changes.
+--------------------------------
+
+this is line A for reset practice
+
+
+
