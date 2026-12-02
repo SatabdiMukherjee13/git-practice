@@ -1,3 +1,17 @@
 Git is a version control system.
 Git tracks changes in files.
 Git helps developers collaborate.
+Git uses commits to save changes.
+Git has a staging area.
+GitHub stores Git repositories online.
+
+PART-2
+Q12. Difference Between git log and git log --oneline
+
+git log:
+Displays detailed commit history, including the full commit ID, author, date and commit message.
+
+git log --oneline:
+Displays commit history in a short, one-line format with abbreviated commit IDs and commit messages.
+
+
