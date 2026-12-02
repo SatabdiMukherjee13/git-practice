@@ -13,5 +13,42 @@ Displays detailed commit history, including the full commit ID, author, date and
 
 git log --oneline:
 Displays commit history in a short, one-line format with abbreviated commit IDs and commit messages.
+------------------------------------------------------------------------------------------------------------
+-Git tracks changes.
+-Git manages versions.
+-Git saves project history.
+
+------------------------------------------------------------------------------------------------------------
 
 
+Q15: Difference Between git diff and git diff HEAD
+
+- "git diff": Shows unstaged changes in the working directory.
+- "git diff HEAD": Shows all changes compared with the latest commit, including staged and unstaged changes.
+
+
+Q16: Difference Between Three Diff Commands
+
+- "git diff": Shows unstaged changes.
+- "git diff --staged": Shows staged changes.
+- "git diff HEAD": Shows all changes compared with the latest commit.
+
+What I observed:
+
+- "git diff" showed no output.
+- "git diff --staged" showed the three added lines.
+- "git diff HEAD" also showed the three added lines.
+
+reason- the changes were staged using git add git-notes.txt.
+
+~Git helps track project changes.
+
+Q17: Difference Between Three Diff Commands after adding one line
+
+-git diff - Displayed the newly added line because it was not staged.
+
+-git diff --staged - Displayed only the previously staged changes.
+
+-git diff HEAD - Displayed both the previously staged changes and the newly added unstaged line.
+
+reason- I added one more line to git-notes.txt after staging the previous changes. Since I did not run git add again, the new line remained unstaged. Therefore, git diff showed the new line, while git diff --staged showed only the previously staged changes.
